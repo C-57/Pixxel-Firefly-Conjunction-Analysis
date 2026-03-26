@@ -1,0 +1,401 @@
+%General Mission Analysis Tool(GMAT) Script
+%Created: 2026-03-22 00:54:39
+
+
+%----------------------------------------
+%---------- Spacecraft
+%----------------------------------------
+
+Create Spacecraft Firefly1;
+Firefly1.DateFormat = UTCGregorian;
+Firefly1.Epoch = '20 Mar 2026 04:01:35.147';
+Firefly1.CoordinateSystem = EarthMJ2000Eq;
+Firefly1.DisplayStateType = Keplerian;
+Firefly1.SMA = 6961.140000000001;
+Firefly1.ECC = 0.000229900000000359;
+Firefly1.INC = 97.7106;
+Firefly1.RAAN = 159.169;
+Firefly1.AOP = 251.2937000000782;
+Firefly1.TA = 108.8032999999218;
+Firefly1.DryMass = 850;
+Firefly1.Cd = 2.2;
+Firefly1.Cr = 1.8;
+Firefly1.DragArea = 15;
+Firefly1.SRPArea = 1;
+Firefly1.SPADDragScaleFactor = 1;
+Firefly1.SPADSRPScaleFactor = 1;
+Firefly1.AtmosDensityScaleFactor = 1;
+Firefly1.ExtendedMassPropertiesModel = 'None';
+Firefly1.NAIFId = -10009001;
+Firefly1.NAIFIdReferenceFrame = -9009001;
+Firefly1.OrbitColor = Red;
+Firefly1.TargetColor = Teal;
+Firefly1.OrbitErrorCovariance = [ 1e+70 0 0 0 0 0 ; 0 1e+70 0 0 0 0 ; 0 0 1e+70 0 0 0 ; 0 0 0 1e+70 0 0 ; 0 0 0 0 1e+70 0 ; 0 0 0 0 0 1e+70 ];
+Firefly1.CdSigma = 1e+70;
+Firefly1.CrSigma = 1e+70;
+Firefly1.Id = 'SatId';
+Firefly1.Attitude = CoordinateSystemFixed;
+Firefly1.SPADSRPInterpolationMethod = Bilinear;
+Firefly1.SPADSRPScaleFactorSigma = 1e+70;
+Firefly1.SPADDragInterpolationMethod = Bilinear;
+Firefly1.SPADDragScaleFactorSigma = 1e+70;
+Firefly1.AtmosDensityScaleFactorSigma = 1e+70;
+Firefly1.ModelFile = 'aura.3ds';
+Firefly1.ModelOffsetX = 0;
+Firefly1.ModelOffsetY = 0;
+Firefly1.ModelOffsetZ = 0;
+Firefly1.ModelRotationX = 0;
+Firefly1.ModelRotationY = 0;
+Firefly1.ModelRotationZ = 0;
+Firefly1.ModelScale = 1;
+Firefly1.AttitudeDisplayStateType = 'Quaternion';
+Firefly1.AttitudeRateDisplayStateType = 'AngularVelocity';
+Firefly1.AttitudeCoordinateSystem = EarthMJ2000Eq;
+Firefly1.EulerAngleSequence = '321';
+
+Create Spacecraft Firefly2;
+Firefly2.DateFormat = UTCGregorian;
+Firefly2.Epoch = '20 Mar 2026 04:01:35.147';
+Firefly2.CoordinateSystem = EarthMJ2000Eq;
+Firefly2.DisplayStateType = Keplerian;
+Firefly2.SMA = 6961.139999999998;
+Firefly2.ECC = 0.0006123999999996147;
+Firefly2.INC = 97.7064;
+Firefly2.RAAN = 158.9816;
+Firefly2.AOP = 26.65479999998456;
+Firefly2.TA = 333.4985000000154;
+Firefly2.DryMass = 850;
+Firefly2.Cd = 2.2;
+Firefly2.Cr = 1.8;
+Firefly2.DragArea = 15;
+Firefly2.SRPArea = 1;
+Firefly2.SPADDragScaleFactor = 1;
+Firefly2.SPADSRPScaleFactor = 1;
+Firefly2.AtmosDensityScaleFactor = 1;
+Firefly2.ExtendedMassPropertiesModel = 'None';
+Firefly2.NAIFId = -10010001;
+Firefly2.NAIFIdReferenceFrame = -9010001;
+Firefly2.OrbitColor = Green;
+Firefly2.TargetColor = LightGray;
+Firefly2.OrbitErrorCovariance = [ 1e+70 0 0 0 0 0 ; 0 1e+70 0 0 0 0 ; 0 0 1e+70 0 0 0 ; 0 0 0 1e+70 0 0 ; 0 0 0 0 1e+70 0 ; 0 0 0 0 0 1e+70 ];
+Firefly2.CdSigma = 1e+70;
+Firefly2.CrSigma = 1e+70;
+Firefly2.Id = 'SatId';
+Firefly2.Attitude = CoordinateSystemFixed;
+Firefly2.SPADSRPInterpolationMethod = Bilinear;
+Firefly2.SPADSRPScaleFactorSigma = 1e+70;
+Firefly2.SPADDragInterpolationMethod = Bilinear;
+Firefly2.SPADDragScaleFactorSigma = 1e+70;
+Firefly2.AtmosDensityScaleFactorSigma = 1e+70;
+Firefly2.ModelFile = 'aura.3ds';
+Firefly2.ModelOffsetX = 0;
+Firefly2.ModelOffsetY = 0;
+Firefly2.ModelOffsetZ = 0;
+Firefly2.ModelRotationX = 0;
+Firefly2.ModelRotationY = 0;
+Firefly2.ModelRotationZ = 0;
+Firefly2.ModelScale = 1;
+Firefly2.AttitudeDisplayStateType = 'Quaternion';
+Firefly2.AttitudeRateDisplayStateType = 'AngularVelocity';
+Firefly2.AttitudeCoordinateSystem = EarthMJ2000Eq;
+Firefly2.EulerAngleSequence = '321';
+
+Create Spacecraft Firefly3;
+Firefly3.DateFormat = UTCGregorian;
+Firefly3.Epoch = '20 Mar 2026 04:01:35.147';
+Firefly3.CoordinateSystem = EarthMJ2000Eq;
+Firefly3.DisplayStateType = Keplerian;
+Firefly3.SMA = 6961.14;
+Firefly3.ECC = 0.0006370999999998234;
+Firefly3.INC = 97.70959999999999;
+Firefly3.RAAN = 159.1704;
+Firefly3.AOP = 101.2947000000115;
+Firefly3.TA = 258.8988999999886;
+Firefly3.DryMass = 850;
+Firefly3.Cd = 2.2;
+Firefly3.Cr = 1.8;
+Firefly3.DragArea = 15;
+Firefly3.SRPArea = 1;
+Firefly3.SPADDragScaleFactor = 1;
+Firefly3.SPADSRPScaleFactor = 1;
+Firefly3.AtmosDensityScaleFactor = 1;
+Firefly3.ExtendedMassPropertiesModel = 'None';
+Firefly3.NAIFId = -10011001;
+Firefly3.NAIFIdReferenceFrame = -9011001;
+Firefly3.OrbitColor = Yellow;
+Firefly3.TargetColor = DarkGray;
+Firefly3.OrbitErrorCovariance = [ 1e+70 0 0 0 0 0 ; 0 1e+70 0 0 0 0 ; 0 0 1e+70 0 0 0 ; 0 0 0 1e+70 0 0 ; 0 0 0 0 1e+70 0 ; 0 0 0 0 0 1e+70 ];
+Firefly3.CdSigma = 1e+70;
+Firefly3.CrSigma = 1e+70;
+Firefly3.Id = 'SatId';
+Firefly3.Attitude = CoordinateSystemFixed;
+Firefly3.SPADSRPInterpolationMethod = Bilinear;
+Firefly3.SPADSRPScaleFactorSigma = 1e+70;
+Firefly3.SPADDragInterpolationMethod = Bilinear;
+Firefly3.SPADDragScaleFactorSigma = 1e+70;
+Firefly3.AtmosDensityScaleFactorSigma = 1e+70;
+Firefly3.ModelFile = 'aura.3ds';
+Firefly3.ModelOffsetX = 0;
+Firefly3.ModelOffsetY = 0;
+Firefly3.ModelOffsetZ = 0;
+Firefly3.ModelRotationX = 0;
+Firefly3.ModelRotationY = 0;
+Firefly3.ModelRotationZ = 0;
+Firefly3.ModelScale = 1;
+Firefly3.AttitudeDisplayStateType = 'Quaternion';
+Firefly3.AttitudeRateDisplayStateType = 'AngularVelocity';
+Firefly3.AttitudeCoordinateSystem = EarthMJ2000Eq;
+Firefly3.EulerAngleSequence = '321';
+
+Create Spacecraft Cartosat3;
+Cartosat3.DateFormat = UTCGregorian;
+Cartosat3.Epoch = '20 Mar 2026 04:01:35.147';
+Cartosat3.CoordinateSystem = EarthMJ2000Eq;
+Cartosat3.DisplayStateType = Keplerian;
+Cartosat3.SMA = 6885.139999999998;
+Cartosat3.ECC = 0.001348800000000079;
+Cartosat3.INC = 97.44029999999999;
+Cartosat3.RAAN = 142.4295;
+Cartosat3.AOP = 104.7422000000083;
+Cartosat3.TA = 255.5307999999917;
+Cartosat3.DryMass = 850;
+Cartosat3.Cd = 2.2;
+Cartosat3.Cr = 1.8;
+Cartosat3.DragArea = 15;
+Cartosat3.SRPArea = 1;
+Cartosat3.SPADDragScaleFactor = 1;
+Cartosat3.SPADSRPScaleFactor = 1;
+Cartosat3.AtmosDensityScaleFactor = 1;
+Cartosat3.ExtendedMassPropertiesModel = 'None';
+Cartosat3.NAIFId = -10012001;
+Cartosat3.NAIFIdReferenceFrame = -9012001;
+Cartosat3.OrbitColor = Blue;
+Cartosat3.TargetColor = DimGray;
+Cartosat3.OrbitErrorCovariance = [ 1e+70 0 0 0 0 0 ; 0 1e+70 0 0 0 0 ; 0 0 1e+70 0 0 0 ; 0 0 0 1e+70 0 0 ; 0 0 0 0 1e+70 0 ; 0 0 0 0 0 1e+70 ];
+Cartosat3.CdSigma = 1e+70;
+Cartosat3.CrSigma = 1e+70;
+Cartosat3.Id = 'SatId';
+Cartosat3.Attitude = CoordinateSystemFixed;
+Cartosat3.SPADSRPInterpolationMethod = Bilinear;
+Cartosat3.SPADSRPScaleFactorSigma = 1e+70;
+Cartosat3.SPADDragInterpolationMethod = Bilinear;
+Cartosat3.SPADDragScaleFactorSigma = 1e+70;
+Cartosat3.AtmosDensityScaleFactorSigma = 1e+70;
+Cartosat3.ModelFile = 'aura.3ds';
+Cartosat3.ModelOffsetX = 0;
+Cartosat3.ModelOffsetY = 0;
+Cartosat3.ModelOffsetZ = 0;
+Cartosat3.ModelRotationX = 0;
+Cartosat3.ModelRotationY = 0;
+Cartosat3.ModelRotationZ = 0;
+Cartosat3.ModelScale = 1;
+Cartosat3.AttitudeDisplayStateType = 'Quaternion';
+Cartosat3.AttitudeRateDisplayStateType = 'AngularVelocity';
+Cartosat3.AttitudeCoordinateSystem = EarthMJ2000Eq;
+Cartosat3.EulerAngleSequence = '321';
+
+%----------------------------------------
+%---------- ForceModels
+%----------------------------------------
+
+Create ODEModel InternalODEModel;
+InternalODEModel.CentralBody = Earth;
+InternalODEModel.PrimaryBodies = {Earth};
+InternalODEModel.Drag = None;
+InternalODEModel.SRP = Off;
+InternalODEModel.RelativisticCorrection = Off;
+InternalODEModel.ErrorControl = RSSStep;
+InternalODEModel.GravityField.Earth.Degree = 4;
+InternalODEModel.GravityField.Earth.Order = 4;
+InternalODEModel.GravityField.Earth.StmLimit = 100;
+InternalODEModel.GravityField.Earth.PotentialFile = 'JGM2.cof';
+InternalODEModel.GravityField.Earth.TideModel = 'None';
+
+%----------------------------------------
+%---------- Propagators
+%----------------------------------------
+
+Create Propagator Prop;
+Prop.FM = InternalODEModel;
+Prop.Type = RungeKutta89;
+Prop.InitialStepSize = 60;
+Prop.Accuracy = 9.999999999999999e-12;
+Prop.MinStep = 0.001;
+Prop.MaxStep = 2700;
+Prop.MaxStepAttempts = 50;
+Prop.StopIfAccuracyIsViolated = true;
+
+%----------------------------------------
+%---------- Subscribers
+%----------------------------------------
+
+Create ReportFile RF1;
+RF1.SolverIterations = Current;
+RF1.UpperLeft = [ 0 0 ];
+RF1.Size = [ 0 0 ];
+RF1.RelativeZOrder = 0;
+RF1.Maximized = false;
+RF1.Filename = 'F1_vs_C3.txt';
+RF1.Precision = 16;
+RF1.Add = {Firefly1.UTCGregorian, Firefly1.X, Firefly1.Y, Firefly1.Z, Cartosat3.X, Cartosat3.Y, Cartosat3.Z};
+RF1.WriteHeaders = true;
+RF1.LeftJustify = On;
+RF1.ZeroFill = Off;
+RF1.FixedWidth = true;
+RF1.Delimiter = ' ';
+RF1.ColumnWidth = 23;
+RF1.WriteReport = true;
+RF1.AppendToExistingFile = false;
+
+Create ReportFile RF2;
+RF2.SolverIterations = Current;
+RF2.UpperLeft = [ 0 0 ];
+RF2.Size = [ 0 0 ];
+RF2.RelativeZOrder = 0;
+RF2.Maximized = false;
+RF2.Filename = 'F2_vs_C3.txt';
+RF2.Precision = 16;
+RF2.Add = {Firefly2.UTCGregorian, Firefly2.X, Firefly2.Y, Firefly2.Z, Cartosat3.X, Cartosat3.Y, Cartosat3.Z};
+RF2.WriteHeaders = true;
+RF2.LeftJustify = On;
+RF2.ZeroFill = Off;
+RF2.FixedWidth = true;
+RF2.Delimiter = ' ';
+RF2.ColumnWidth = 23;
+RF2.WriteReport = true;
+RF2.AppendToExistingFile = false;
+
+Create ReportFile RF3;
+RF3.SolverIterations = Current;
+RF3.UpperLeft = [ 0 0 ];
+RF3.Size = [ 0 0 ];
+RF3.RelativeZOrder = 0;
+RF3.Maximized = false;
+RF3.Filename = 'F3_vs_C3.txt';
+RF3.Precision = 16;
+RF3.Add = {Firefly3.UTCGregorian, Firefly3.X, Firefly3.Y, Firefly3.Z, Cartosat3.X, Cartosat3.Y, Cartosat3.Z};
+RF3.WriteHeaders = true;
+RF3.LeftJustify = On;
+RF3.ZeroFill = Off;
+RF3.FixedWidth = true;
+RF3.Delimiter = ' ';
+RF3.ColumnWidth = 23;
+RF3.WriteReport = true;
+RF3.AppendToExistingFile = false;
+
+Create ReportFile RF4;
+RF4.SolverIterations = Current;
+RF4.UpperLeft = [ 0 0 ];
+RF4.Size = [ 0 0 ];
+RF4.RelativeZOrder = 0;
+RF4.Maximized = false;
+RF4.Filename = 'F1_vs_F2.txt';
+RF4.Precision = 16;
+RF4.Add = {Firefly1.UTCGregorian, Firefly1.X, Firefly1.Y, Firefly1.Z, Firefly2.X, Firefly2.Y, Firefly2.Z};
+RF4.WriteHeaders = true;
+RF4.LeftJustify = On;
+RF4.ZeroFill = Off;
+RF4.FixedWidth = true;
+RF4.Delimiter = ' ';
+RF4.ColumnWidth = 23;
+RF4.WriteReport = true;
+RF4.AppendToExistingFile = false;
+
+Create ReportFile RF5;
+RF5.SolverIterations = Current;
+RF5.UpperLeft = [ 0 0 ];
+RF5.Size = [ 0 0 ];
+RF5.RelativeZOrder = 0;
+RF5.Maximized = false;
+RF5.Filename = 'F1_vs_F3.txt';
+RF5.Precision = 16;
+RF5.Add = {Firefly1.UTCGregorian, Firefly1.X, Firefly1.Y, Firefly1.Z, Firefly3.X, Firefly3.Y, Firefly3.Z};
+RF5.WriteHeaders = true;
+RF5.LeftJustify = On;
+RF5.ZeroFill = Off;
+RF5.FixedWidth = true;
+RF5.Delimiter = ' ';
+RF5.ColumnWidth = 23;
+RF5.WriteReport = true;
+RF5.AppendToExistingFile = false;
+
+Create ReportFile RF6;
+RF6.SolverIterations = Current;
+RF6.UpperLeft = [ 0 0 ];
+RF6.Size = [ 0 0 ];
+RF6.RelativeZOrder = 0;
+RF6.Maximized = false;
+RF6.Filename = 'F2_vs_F3.txt';
+RF6.Precision = 16;
+RF6.Add = {Firefly2.UTCGregorian, Firefly2.X, Firefly2.Y, Firefly2.Z, Firefly3.X, Firefly3.Y, Firefly3.Z};
+RF6.WriteHeaders = true;
+RF6.LeftJustify = On;
+RF6.ZeroFill = Off;
+RF6.FixedWidth = true;
+RF6.Delimiter = ' ';
+RF6.ColumnWidth = 23;
+RF6.WriteReport = true;
+RF6.AppendToExistingFile = false;
+
+Create OrbitView OrbitView1;
+OrbitView1.SolverIterations = Current;
+OrbitView1.UpperLeft = [ 0.002042483660130719 0 ];
+OrbitView1.Size = [ 0.5 0.4498044328552803 ];
+OrbitView1.RelativeZOrder = 34;
+OrbitView1.Maximized = false;
+OrbitView1.Add = {Firefly1, Firefly2, Firefly3, Cartosat3, Earth};
+OrbitView1.CoordinateSystem = EarthMJ2000Eq;
+OrbitView1.DrawObject = [ true true true true true ];
+OrbitView1.DataCollectFrequency = 1;
+OrbitView1.UpdatePlotFrequency = 50;
+OrbitView1.NumPointsToRedraw = 0;
+OrbitView1.ShowPlot = true;
+OrbitView1.MaxPlotPoints = 20000;
+OrbitView1.ShowLabels = true;
+OrbitView1.ViewPointReference = Earth;
+OrbitView1.ViewPointVector = [ 0 0 30000 ];
+OrbitView1.ViewDirection = Earth;
+OrbitView1.ViewScaleFactor = 2;
+OrbitView1.ViewUpCoordinateSystem = EarthMJ2000Eq;
+OrbitView1.ViewUpAxis = Z;
+OrbitView1.EclipticPlane = Off;
+OrbitView1.XYPlane = On;
+OrbitView1.WireFrame = Off;
+OrbitView1.Axes = On;
+OrbitView1.Grid = Off;
+OrbitView1.SunLine = Off;
+OrbitView1.UseInitialView = On;
+OrbitView1.StarCount = 7000;
+OrbitView1.EnableStars = On;
+OrbitView1.EnableConstellations = On;
+
+Create GroundTrackPlot GroundTrack1;
+GroundTrack1.SolverIterations = Current;
+GroundTrack1.UpperLeft = [ 0.002042483660130719 0.4524119947848761 ];
+GroundTrack1.Size = [ 0.5 0.4498044328552803 ];
+GroundTrack1.RelativeZOrder = 44;
+GroundTrack1.Maximized = false;
+GroundTrack1.Add = {Firefly1, Firefly2, Firefly3, Cartosat3};
+GroundTrack1.DataCollectFrequency = 1;
+GroundTrack1.UpdatePlotFrequency = 50;
+GroundTrack1.NumPointsToRedraw = 0;
+GroundTrack1.ShowPlot = true;
+GroundTrack1.MaxPlotPoints = 20000;
+GroundTrack1.CentralBody = Earth;
+GroundTrack1.TextureMap = 'ModifiedBlueMarble.jpg';
+
+%----------------------------------------
+%---------- Arrays, Variables, Strings
+%----------------------------------------
+Create Variable dist_F1_C3;
+
+
+
+%----------------------------------------
+%---------- Mission Sequence
+%----------------------------------------
+
+
+BeginMissionSequence;
+Propagate Prop(Firefly1, Firefly2, Firefly3, Cartosat3) {Firefly1.ElapsedDays = 7};
+Report RF1 Firefly1.UTCGregorian Firefly1.X Firefly1.Y Firefly1.Z Cartosat3.X Cartosat3.Y Cartosat3.Z;
